@@ -1,305 +1,19 @@
 {
- "updated": "2026-12-05T16:52:02.799Z",
- "creditsRemaining": 444,
+ "updated": "2026-12-08T20:13:35.098Z",
+ "creditsRemaining": 430,
  "fixtures": [
   {
-   "id": "7f35e6b5b60cdd53ff0767e8ec5c7d50",
-   "league": "FA Cup",
-   "kickoff": "2026-12-05T17:15:00Z",
-   "home": "Dover Athletic FC",
-   "away": "Leicester City",
-   "h": "11.00",
-   "d": "7.00",
-   "a": "1.17",
+   "id": "9b44608d967ca29142c356fe549387d8",
+   "league": "EFL Trophy",
+   "kickoff": "2026-12-09T19:00:00Z",
+   "home": "Plymouth Argyle",
+   "away": "Peterborough United",
+   "h": "1.70",
+   "d": "3.90",
+   "a": "4.00",
    "o": "",
    "u": "",
-   "books": 17
-  },
-  {
-   "id": "dfaf905afe62b3d0dbfe1757da362f21",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T17:30:00Z",
-   "home": "Nottingham Forest",
-   "away": "Brighton and Hove Albion",
-   "h": "3.15",
-   "d": "3.30",
-   "a": "2.30",
-   "o": "2.02",
-   "u": "1.79",
-   "books": 20
-  },
-  {
-   "id": "77065ae0e6e47f225520d529197c7e59",
-   "league": "Scottish Premiership",
-   "kickoff": "2026-12-05T17:30:00Z",
-   "home": "St Mirren",
-   "away": "Hearts",
-   "h": "4.22",
-   "d": "4.00",
-   "a": "1.71",
-   "o": "1.60",
-   "u": "2.32",
    "books": 18
-  },
-  {
-   "id": "0914c4bf6d6a0d17ddd946b34b4e8912",
-   "league": "Premier League",
-   "kickoff": "2026-12-05T20:00:00Z",
-   "home": "Brentford",
-   "away": "Manchester City",
-   "h": "3.23",
-   "d": "3.77",
-   "a": "2.05",
-   "o": "",
-   "u": "",
-   "books": 20
-  },
-  {
-   "id": "6bab2818e4b7fcf988919fd80b87177b",
-   "league": "FA Cup",
-   "kickoff": "2026-12-05T20:00:00Z",
-   "home": "Barrow AFC",
-   "away": "Kidderminster Harriers FC",
-   "h": "1.80",
-   "d": "3.60",
-   "a": "3.90",
-   "o": "1.78",
-   "u": "2.09",
-   "books": 17
-  },
-  {
-   "id": "33b6058246741e04c3989a3481a15e80",
-   "league": "Championship",
-   "kickoff": "2026-12-06T12:00:00Z",
-   "home": "Burnley",
-   "away": "Preston North End",
-   "h": "1.70",
-   "d": "4.00",
-   "a": "4.40",
-   "o": "1.62",
-   "u": "2.30",
-   "books": 19
-  },
-  {
-   "id": "2340b9cd6f5d4642539e1649205d9845",
-   "league": "FA Cup",
-   "kickoff": "2026-12-06T12:15:00Z",
-   "home": "Salisbury FC",
-   "away": "Blackpool",
-   "h": "4.00",
-   "d": "4.00",
-   "a": "1.67",
-   "o": "1.58",
-   "u": "2.35",
-   "books": 17
-  },
-  {
-   "id": "b8725d38e30dcd0b3f19e689a65387d9",
-   "league": "Premier League",
-   "kickoff": "2026-12-06T14:00:00Z",
-   "home": "Everton",
-   "away": "Fulham",
-   "h": "2.30",
-   "d": "3.40",
-   "a": "3.00",
-   "o": "1.90",
-   "u": "1.86",
-   "books": 20
-  },
-  {
-   "id": "e6ead961d2200d2a81bb31c2e3e4b09b",
-   "league": "Premier League",
-   "kickoff": "2026-12-06T14:00:00Z",
-   "home": "Newcastle United",
-   "away": "Sunderland",
-   "h": "1.80",
-   "d": "3.70",
-   "a": "4.34",
-   "o": "1.86",
-   "u": "1.94",
-   "books": 20
-  },
-  {
-   "id": "9101e7a827a89f6e1deed9c9c59615bd",
-   "league": "FA Cup",
-   "kickoff": "2026-12-06T14:30:00Z",
-   "home": "AFC Fylde",
-   "away": "Luton Town",
-   "h": "5.00",
-   "d": "4.50",
-   "a": "1.50",
-   "o": "",
-   "u": "",
-   "books": 17
-  },
-  {
-   "id": "ae7b345fdd4831586d7a2adb95bde2e7",
-   "league": "FA Cup",
-   "kickoff": "2026-12-06T15:15:00Z",
-   "home": "Crewe Alexandra",
-   "away": "Plymouth Argyle",
-   "h": "3.50",
-   "d": "3.65",
-   "a": "1.87",
-   "o": "1.63",
-   "u": "2.31",
-   "books": 17
-  },
-  {
-   "id": "cd691e8b28d5b604d02299341205b52c",
-   "league": "Premier League",
-   "kickoff": "2026-12-06T16:30:00Z",
-   "home": "Tottenham Hotspur",
-   "away": "Arsenal",
-   "h": "3.80",
-   "d": "3.50",
-   "a": "1.95",
-   "o": "1.90",
-   "u": "1.90",
-   "books": 20
-  },
-  {
-   "id": "33d9b7130a77cff449f37c5b9251d37c",
-   "league": "FA Cup",
-   "kickoff": "2026-12-06T17:30:00Z",
-   "home": "Plymouth Parkway FC",
-   "away": "Barnet FC",
-   "h": "6.50",
-   "d": "4.80",
-   "a": "1.38",
-   "o": "",
-   "u": "",
-   "books": 17
-  },
-  {
-   "id": "65dc4828cb292f311e5252ec86277cf3",
-   "league": "FA Cup",
-   "kickoff": "2026-12-07T19:30:00Z",
-   "home": "Guiseley AFC",
-   "away": "Notts County FC",
-   "h": "5.50",
-   "d": "4.31",
-   "a": "1.46",
-   "o": "",
-   "u": "",
-   "books": 16
-  },
-  {
-   "id": "9035077cf66552dd82691284970bad78",
-   "league": "Scottish Premiership",
-   "kickoff": "2026-12-07T20:00:00Z",
-   "home": "Hibernian",
-   "away": "Rangers",
-   "h": "4.60",
-   "d": "4.00",
-   "a": "1.62",
-   "o": "1.58",
-   "u": "2.32",
-   "books": 18
-  },
-  {
-   "id": "efdccc2a1cc95b14be2d59c1097e90e4",
-   "league": "Championship",
-   "kickoff": "2026-12-08T19:45:00Z",
-   "home": "Blackburn Rovers",
-   "away": "Norwich City",
-   "h": "3.10",
-   "d": "3.50",
-   "a": "2.05",
-   "o": "1.69",
-   "u": "2.08",
-   "books": 15
-  },
-  {
-   "id": "eb5f38fa6074b27a098b8c534dba4347",
-   "league": "Championship",
-   "kickoff": "2026-12-08T19:45:00Z",
-   "home": "Swansea City",
-   "away": "Bolton Wanderers",
-   "h": "1.70",
-   "d": "3.85",
-   "a": "4.25",
-   "o": "1.62",
-   "u": "2.20",
-   "books": 17
-  },
-  {
-   "id": "cfcc80c16b9b15c3e694cf8468b177b0",
-   "league": "Championship",
-   "kickoff": "2026-12-08T19:45:00Z",
-   "home": "West Bromwich Albion",
-   "away": "Cardiff City",
-   "h": "1.65",
-   "d": "4.05",
-   "a": "4.30",
-   "o": "1.50",
-   "u": "2.45",
-   "books": 16
-  },
-  {
-   "id": "2015587e6e21c65fdda2bdf16ffe276b",
-   "league": "Championship",
-   "kickoff": "2026-12-08T19:45:00Z",
-   "home": "Wrexham AFC",
-   "away": "Charlton Athletic",
-   "h": "1.70",
-   "d": "3.52",
-   "a": "4.67",
-   "o": "1.96",
-   "u": "1.76",
-   "books": 16
-  },
-  {
-   "id": "3b759854643eef665dffbb113e1cd755",
-   "league": "Championship",
-   "kickoff": "2026-12-08T19:45:00Z",
-   "home": "Millwall",
-   "away": "Sheffield United",
-   "h": "2.38",
-   "d": "3.30",
-   "a": "2.80",
-   "o": "1.83",
-   "u": "1.91",
-   "books": 17
-  },
-  {
-   "id": "e3164a93436757388aeb19b97fe7a967",
-   "league": "Championship",
-   "kickoff": "2026-12-08T19:45:00Z",
-   "home": "Queens Park Rangers",
-   "away": "Wolverhampton Wanderers",
-   "h": "3.10",
-   "d": "3.40",
-   "a": "2.15",
-   "o": "1.80",
-   "u": "1.91",
-   "books": 15
-  },
-  {
-   "id": "3bda297b51104eabf24efdd5e7760345",
-   "league": "Championship",
-   "kickoff": "2026-12-08T20:00:00Z",
-   "home": "Birmingham City",
-   "away": "Watford",
-   "h": "1.49",
-   "d": "4.20",
-   "a": "5.50",
-   "o": "1.65",
-   "u": "2.15",
-   "books": 15
-  },
-  {
-   "id": "2d1a4524f5a01ba0fc111de996203378",
-   "league": "Championship",
-   "kickoff": "2026-12-08T20:00:00Z",
-   "home": "West Ham United",
-   "away": "Middlesbrough",
-   "h": "2.30",
-   "d": "3.70",
-   "a": "2.65",
-   "o": "",
-   "u": "",
-   "books": 16
   },
   {
    "id": "bdd5511f130bf459ee4a74d191392b99",
@@ -307,12 +21,12 @@
    "kickoff": "2026-12-09T19:45:00Z",
    "home": "Derby County",
    "away": "Bristol City",
-   "h": "2.62",
-   "d": "3.25",
-   "a": "2.52",
-   "o": "1.90",
-   "u": "1.78",
-   "books": 16
+   "h": "2.55",
+   "d": "3.30",
+   "a": "2.63",
+   "o": "1.95",
+   "u": "1.80",
+   "books": 21
   },
   {
    "id": "76c28d54d1a9c7270b272ca9de1889ac",
@@ -320,12 +34,12 @@
    "kickoff": "2026-12-09T19:45:00Z",
    "home": "Lincoln City",
    "away": "Stoke City",
-   "h": "2.90",
+   "h": "3.02",
    "d": "3.20",
    "a": "2.30",
-   "o": "2.04",
+   "o": "2.08",
    "u": "1.73",
-   "books": 16
+   "books": 20
   },
   {
    "id": "de1026d5bb95fdd396613d0fd3d06826",
@@ -333,12 +47,12 @@
    "kickoff": "2026-12-09T19:45:00Z",
    "home": "Preston North End",
    "away": "Portsmouth",
-   "h": "2.90",
-   "d": "3.25",
-   "a": "2.29",
-   "o": "1.95",
-   "u": "1.77",
-   "books": 12
+   "h": "3.10",
+   "d": "3.20",
+   "a": "2.30",
+   "o": "2.12",
+   "u": "1.75",
+   "books": 20
   },
   {
    "id": "2135c982bba3ab1c80689ae647fdd117",
@@ -346,12 +60,12 @@
    "kickoff": "2026-12-09T20:00:00Z",
    "home": "Southampton",
    "away": "Burnley",
-   "h": "1.67",
-   "d": "3.92",
-   "a": "4.20",
-   "o": "1.56",
-   "u": "2.28",
-   "books": 12
+   "h": "1.62",
+   "d": "4.20",
+   "a": "4.72",
+   "o": "1.58",
+   "u": "2.44",
+   "books": 20
   },
   {
    "id": "dc71c589c63b5d49f80d1ebb5e37cc37",
@@ -359,12 +73,12 @@
    "kickoff": "2026-12-10T20:00:00Z",
    "home": "Leicester City",
    "away": "Sheffield Wednesday",
-   "h": "1.70",
+   "h": "1.67",
    "d": "4.00",
-   "a": "3.80",
+   "a": "4.20",
    "o": "",
    "u": "",
-   "books": 15
+   "books": 21
   },
   {
    "id": "b33fa812848bb6e14c4524862fbeb6c0",
@@ -372,12 +86,12 @@
    "kickoff": "2026-12-11T20:00:00Z",
    "home": "Bolton Wanderers",
    "away": "Wrexham AFC",
-   "h": "2.83",
-   "d": "3.27",
-   "a": "2.30",
+   "h": "2.84",
+   "d": "3.42",
+   "a": "2.25",
    "o": "1.83",
    "u": "1.88",
-   "books": 6
+   "books": 18
   },
   {
    "id": "4a78f8f8558fc3875cacace824040b2d",
@@ -385,12 +99,12 @@
    "kickoff": "2026-12-12T12:30:00Z",
    "home": "Preston North End",
    "away": "Middlesbrough",
-   "h": "6.38",
-   "d": "4.65",
-   "a": "1.38",
+   "h": "5.50",
+   "d": "4.33",
+   "a": "1.45",
    "o": "",
    "u": "",
-   "books": 6
+   "books": 17
   },
   {
    "id": "7fd23ab13f7ad1d3f392e42c97dc0049",
@@ -398,12 +112,12 @@
    "kickoff": "2026-12-12T12:30:00Z",
    "home": "Queens Park Rangers",
    "away": "Watford",
-   "h": "1.56",
-   "d": "3.98",
-   "a": "4.95",
+   "h": "1.52",
+   "d": "4.00",
+   "a": "5.00",
    "o": "1.63",
    "u": "2.17",
-   "books": 6
+   "books": 17
   },
   {
    "id": "163a6afd12f192b494588d0d0fee75d8",
@@ -411,12 +125,12 @@
    "kickoff": "2026-12-12T12:30:00Z",
    "home": "Stoke City",
    "away": "West Bromwich Albion",
-   "h": "2.52",
-   "d": "3.15",
-   "a": "2.62",
-   "o": "2.00",
+   "h": "2.50",
+   "d": "3.20",
+   "a": "2.60",
+   "o": "1.95",
    "u": "1.74",
-   "books": 6
+   "books": 17
   },
   {
    "id": "84ed0760f119373dc77da1c712015fd3",
@@ -424,12 +138,12 @@
    "kickoff": "2026-12-12T12:30:00Z",
    "home": "Burton Albion",
    "away": "Reading",
-   "h": "4.20",
-   "d": "3.85",
-   "a": "1.67",
-   "o": "1.60",
-   "u": "2.17",
-   "books": 13
+   "h": "4.45",
+   "d": "4.00",
+   "a": "1.64",
+   "o": "1.62",
+   "u": "2.15",
+   "books": 18
   },
   {
    "id": "f01a13ef103a4c7665492fcbf716039f",
@@ -437,12 +151,12 @@
    "kickoff": "2026-12-12T12:30:00Z",
    "home": "Stevenage",
    "away": "Stockport County FC",
-   "h": "4.20",
-   "d": "3.45",
-   "a": "1.75",
+   "h": "4.33",
+   "d": "3.58",
+   "a": "1.76",
    "o": "1.80",
-   "u": "1.85",
-   "books": 13
+   "u": "1.88",
+   "books": 18
   },
   {
    "id": "7075adb10de30436e56cb2fd362ece67",
@@ -450,12 +164,12 @@
    "kickoff": "2026-12-12T12:30:00Z",
    "home": "Chesterfield FC",
    "away": "Grimsby Town",
-   "h": "1.85",
-   "d": "3.60",
-   "a": "3.60",
-   "o": "1.55",
-   "u": "2.25",
-   "books": 10
+   "h": "1.89",
+   "d": "3.73",
+   "a": "3.73",
+   "o": "1.61",
+   "u": "2.17",
+   "books": 18
   },
   {
    "id": "c63e99c5fe231bbeeff4a66dd5d34d1b",
@@ -463,12 +177,12 @@
    "kickoff": "2026-12-12T12:30:00Z",
    "home": "Tranmere Rovers",
    "away": "York City",
-   "h": "2.62",
-   "d": "3.50",
-   "a": "2.30",
-   "o": "1.60",
-   "u": "2.15",
-   "books": 10
+   "h": "2.63",
+   "d": "3.60",
+   "a": "2.39",
+   "o": "1.66",
+   "u": "2.09",
+   "books": 18
   },
   {
    "id": "0d60c6ac43379c1c70560c09bf60c69b",
@@ -476,12 +190,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Portsmouth",
    "away": "Birmingham City",
-   "h": "2.80",
-   "d": "3.20",
-   "a": "2.37",
-   "o": "1.96",
+   "h": "2.90",
+   "d": "3.30",
+   "a": "2.20",
+   "o": "1.92",
    "u": "1.76",
-   "books": 6
+   "books": 17
   },
   {
    "id": "60f451039cddfb79a57c480b1f9b4d06",
@@ -489,12 +203,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Blackburn Rovers",
    "away": "Derby County",
-   "h": "1.92",
-   "d": "3.40",
-   "a": "3.65",
-   "o": "1.93",
-   "u": "1.79",
-   "books": 5
+   "h": "2.05",
+   "d": "3.35",
+   "a": "3.30",
+   "o": "1.91",
+   "u": "1.81",
+   "books": 17
   },
   {
    "id": "84c43a2160635de73e52a0f3e7c9a456",
@@ -502,12 +216,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "West Ham United",
    "away": "Bristol City",
-   "h": "1.48",
-   "d": "4.20",
-   "a": "5.75",
-   "o": "1.57",
-   "u": "2.25",
-   "books": 5
+   "h": "1.40",
+   "d": "4.50",
+   "a": "6.25",
+   "o": "",
+   "u": "",
+   "books": 15
   },
   {
    "id": "915b369b1db29a7b9c83e91b29f5b160",
@@ -515,12 +229,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Sheffield United",
    "away": "Burnley",
-   "h": "1.95",
-   "d": "3.48",
-   "a": "3.42",
-   "o": "1.72",
-   "u": "2.02",
-   "books": 6
+   "h": "1.88",
+   "d": "3.60",
+   "a": "3.50",
+   "o": "1.67",
+   "u": "2.11",
+   "books": 15
   },
   {
    "id": "aed19c76e9381185f86124dd9caf62db",
@@ -528,12 +242,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Cardiff City",
    "away": "Southampton",
-   "h": "2.60",
-   "d": "3.65",
-   "a": "2.32",
+   "h": "2.90",
+   "d": "3.80",
+   "a": "2.00",
    "o": "",
    "u": "",
-   "books": 5
+   "books": 17
   },
   {
    "id": "d9f62b82a8fc709d3ee2614151fd480e",
@@ -541,12 +255,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Charlton Athletic",
    "away": "Swansea City",
-   "h": "3.17",
-   "d": "3.25",
-   "a": "2.11",
-   "o": "1.89",
-   "u": "1.83",
-   "books": 6
+   "h": "3.20",
+   "d": "3.30",
+   "a": "2.10",
+   "o": "1.80",
+   "u": "1.85",
+   "books": 16
   },
   {
    "id": "6fb96e16be971464e556f512e0941572",
@@ -555,11 +269,11 @@
    "home": "Wolverhampton Wanderers",
    "away": "Millwall",
    "h": "1.50",
-   "d": "4.10",
-   "a": "5.40",
-   "o": "1.64",
-   "u": "2.15",
-   "books": 5
+   "d": "4.20",
+   "a": "5.50",
+   "o": "1.62",
+   "u": "2.19",
+   "books": 16
   },
   {
    "id": "ee8987cfa886a15d8f291d5afb7fc4da",
@@ -567,12 +281,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Peterborough United",
    "away": "Barnsley",
-   "h": "2.05",
-   "d": "3.70",
-   "a": "2.95",
+   "h": "1.96",
+   "d": "3.77",
+   "a": "3.20",
    "o": "",
    "u": "",
-   "books": 12
+   "books": 18
   },
   {
    "id": "91a2d2128840ca3b74220f8dfaff7046",
@@ -580,12 +294,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Oxford United",
    "away": "Blackpool",
-   "h": "1.52",
-   "d": "4.00",
-   "a": "4.90",
-   "o": "1.60",
-   "u": "2.23",
-   "books": 12
+   "h": "1.53",
+   "d": "4.20",
+   "a": "5.13",
+   "o": "1.56",
+   "u": "2.30",
+   "books": 18
   },
   {
    "id": "775dd969ed55feff5544b3a10f9212d3",
@@ -594,11 +308,11 @@
    "home": "Bradford City",
    "away": "Wimbledon",
    "h": "1.44",
-   "d": "4.00",
+   "d": "4.33",
    "a": "6.00",
    "o": "1.72",
    "u": "1.98",
-   "books": 13
+   "books": 19
   },
   {
    "id": "f18814d57080af9a6c6d54bf197a27c6",
@@ -607,11 +321,11 @@
    "home": "Doncaster Rovers",
    "away": "Bromley FC",
    "h": "1.64",
-   "d": "3.80",
-   "a": "4.37",
-   "o": "1.63",
-   "u": "2.17",
-   "books": 12
+   "d": "4.00",
+   "a": "4.60",
+   "o": "1.60",
+   "u": "2.19",
+   "books": 18
   },
   {
    "id": "0c1d69e65a94e406d7363cfd06eee19b",
@@ -619,12 +333,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Milton Keynes Dons",
    "away": "Cambridge United",
-   "h": "1.95",
-   "d": "3.50",
-   "a": "3.25",
+   "h": "1.91",
+   "d": "3.60",
+   "a": "3.53",
    "o": "1.69",
    "u": "2.04",
-   "books": 13
+   "books": 20
   },
   {
    "id": "93b14477081e262bf54aae9d824f0e3c",
@@ -632,12 +346,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Huddersfield Town",
    "away": "Leyton Orient",
-   "h": "1.42",
-   "d": "4.40",
-   "a": "5.67",
+   "h": "1.44",
+   "d": "4.50",
+   "a": "6.00",
    "o": "1.56",
    "u": "2.28",
-   "books": 12
+   "books": 20
   },
   {
    "id": "d20e4b35f8c02538b92010c7e6e029f9",
@@ -646,11 +360,11 @@
    "home": "Luton",
    "away": "Wigan Athletic",
    "h": "1.44",
-   "d": "4.37",
+   "d": "4.50",
    "a": "5.80",
-   "o": "1.53",
-   "u": "2.30",
-   "books": 12
+   "o": "",
+   "u": "",
+   "books": 17
   },
   {
    "id": "62212a8b4488eae81363a648eb36a20e",
@@ -658,12 +372,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Mansfield Town",
    "away": "Wycombe Wanderers",
-   "h": "2.45",
-   "d": "3.40",
-   "a": "2.50",
-   "o": "1.61",
-   "u": "2.17",
-   "books": 12
+   "h": "2.30",
+   "d": "3.60",
+   "a": "2.65",
+   "o": "1.63",
+   "u": "2.14",
+   "books": 17
   },
   {
    "id": "b5ec8f07906372b1cc0315e92bb6594d",
@@ -671,12 +385,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Notts County",
    "away": "Plymouth Argyle",
-   "h": "2.46",
-   "d": "3.30",
-   "a": "2.40",
-   "o": "1.74",
-   "u": "1.97",
-   "books": 13
+   "h": "2.35",
+   "d": "3.42",
+   "a": "2.66",
+   "o": "1.77",
+   "u": "1.94",
+   "books": 20
   },
   {
    "id": "560832ee5c67bfbbf4142b911f5023f4",
@@ -684,12 +398,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Bristol Rovers",
    "away": "Accrington Stanley",
-   "h": "1.80",
-   "d": "3.50",
-   "a": "3.70",
-   "o": "1.71",
-   "u": "1.96",
-   "books": 9
+   "h": "1.85",
+   "d": "3.55",
+   "a": "3.75",
+   "o": "1.77",
+   "u": "1.91",
+   "books": 19
   },
   {
    "id": "d0a9547947ef4c068b87564afea011cb",
@@ -697,12 +411,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Barnet",
    "away": "Northampton Town",
-   "h": "1.64",
-   "d": "3.73",
-   "a": "4.55",
-   "o": "1.79",
-   "u": "1.88",
-   "books": 10
+   "h": "1.67",
+   "d": "3.75",
+   "a": "4.60",
+   "o": "1.75",
+   "u": "1.90",
+   "books": 19
   },
   {
    "id": "5805b43bbd4922cc77c5addbe52f9ddd",
@@ -710,12 +424,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Cheltenham Town",
    "away": "Crewe Alexandra",
-   "h": "2.50",
-   "d": "3.23",
-   "a": "2.60",
+   "h": "2.46",
+   "d": "3.30",
+   "a": "2.63",
    "o": "1.71",
-   "u": "1.98",
-   "books": 10
+   "u": "2.02",
+   "books": 18
   },
   {
    "id": "d823d918735487f3a3fbb037e6803317",
@@ -723,12 +437,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Salford City",
    "away": "Colchester United",
-   "h": "1.59",
-   "d": "3.75",
-   "a": "4.78",
+   "h": "1.62",
+   "d": "3.90",
+   "a": "4.80",
    "o": "1.65",
-   "u": "2.08",
-   "books": 10
+   "u": "2.11",
+   "books": 18
   },
   {
    "id": "4b99ef01e2c5054e2cb9fd33a30da55d",
@@ -736,12 +450,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Crawley Town",
    "away": "Newport County",
-   "h": "2.75",
-   "d": "3.45",
+   "h": "2.88",
+   "d": "3.40",
    "a": "2.25",
-   "o": "1.70",
-   "u": "1.98",
-   "books": 10
+   "o": "1.71",
+   "u": "2.01",
+   "books": 18
   },
   {
    "id": "fe3e6586de0ce8355a1920cac0ba9bac",
@@ -749,12 +463,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Exeter City",
    "away": "Rochdale",
-   "h": "1.91",
+   "h": "1.88",
    "d": "3.40",
-   "a": "3.60",
-   "o": "1.86",
+   "a": "3.75",
+   "o": "1.85",
    "u": "1.80",
-   "books": 9
+   "books": 20
   },
   {
    "id": "ac99ce4455b2cac087f3493021b35cb3",
@@ -762,12 +476,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Fleetwood Town",
    "away": "Swindon Town",
-   "h": "1.64",
-   "d": "3.75",
-   "a": "4.40",
-   "o": "1.65",
-   "u": "2.06",
-   "books": 9
+   "h": "1.70",
+   "d": "3.80",
+   "a": "4.33",
+   "o": "1.63",
+   "u": "2.12",
+   "books": 17
   },
   {
    "id": "cb05fcd45b7c13651e960cb5b3fb97da",
@@ -775,12 +489,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Oldham Athletic",
    "away": "Gillingham",
-   "h": "1.80",
+   "h": "1.81",
    "d": "3.50",
-   "a": "3.90",
-   "o": "1.86",
-   "u": "1.81",
-   "books": 9
+   "a": "4.00",
+   "o": "1.83",
+   "u": "1.83",
+   "books": 20
   },
   {
    "id": "418fd862093b35d066f67f65f6e5ab0c",
@@ -789,11 +503,11 @@
    "home": "Shrewsbury Town",
    "away": "Port Vale",
    "h": "2.70",
-   "d": "3.25",
-   "a": "2.40",
-   "o": "2.02",
-   "u": "1.69",
-   "books": 9
+   "d": "3.30",
+   "a": "2.44",
+   "o": "2.08",
+   "u": "1.67",
+   "books": 18
   },
   {
    "id": "60f6e4a301a32550f379d0825b8782bf",
@@ -803,10 +517,10 @@
    "away": "Walsall",
    "h": "2.50",
    "d": "3.40",
-   "a": "2.50",
-   "o": "1.65",
-   "u": "2.02",
-   "books": 10
+   "a": "2.55",
+   "o": "1.67",
+   "u": "2.07",
+   "books": 18
   },
   {
    "id": "801891db3ea7475f18fd0a6454759397",
@@ -814,12 +528,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Fulham",
    "away": "Brentford",
-   "h": "2.50",
-   "d": "3.50",
-   "a": "2.60",
-   "o": "1.68",
-   "u": "2.15",
-   "books": 17
+   "h": "2.90",
+   "d": "3.45",
+   "a": "2.30",
+   "o": "1.70",
+   "u": "2.17",
+   "books": 21
   },
   {
    "id": "719efb642d4e7a8c77f8eb9bd37e0039",
@@ -827,12 +541,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Ipswich Town",
    "away": "Newcastle United",
-   "h": "3.00",
+   "h": "3.40",
    "d": "3.60",
-   "a": "2.20",
-   "o": "1.56",
-   "u": "2.35",
-   "books": 17
+   "a": "2.02",
+   "o": "1.63",
+   "u": "2.25",
+   "books": 21
   },
   {
    "id": "6531f078db2bf0b53d3ea3c067f0ea9d",
@@ -840,12 +554,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Liverpool",
    "away": "Leeds United",
-   "h": "1.75",
-   "d": "3.80",
-   "a": "4.20",
+   "h": "1.80",
+   "d": "3.75",
+   "a": "4.10",
    "o": "1.68",
-   "u": "2.15",
-   "books": 17
+   "u": "2.17",
+   "books": 21
   },
   {
    "id": "1b89827a3cf02bb936ffca2019f40430",
@@ -853,12 +567,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Falkirk F.C.",
    "away": "Aberdeen",
-   "h": "2.20",
-   "d": "3.45",
-   "a": "2.80",
+   "h": "2.38",
+   "d": "3.40",
+   "a": "2.70",
    "o": "1.71",
-   "u": "2.08",
-   "books": 17
+   "u": "2.09",
+   "books": 19
   },
   {
    "id": "7d1b269fc02816fd2d95df6694bca95a",
@@ -866,12 +580,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Kilmarnock",
    "away": "Dundee FC",
-   "h": "1.83",
-   "d": "3.75",
-   "a": "3.40",
-   "o": "1.61",
-   "u": "2.23",
-   "books": 17
+   "h": "1.87",
+   "d": "3.70",
+   "a": "3.60",
+   "o": "1.57",
+   "u": "2.33",
+   "books": 19
   },
   {
    "id": "7bca563b120ee6a2a03505539402a4fc",
@@ -879,12 +593,12 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "home": "Dundee United",
    "away": "St Mirren",
-   "h": "1.65",
-   "d": "4.10",
-   "a": "4.20",
+   "h": "1.60",
+   "d": "4.33",
+   "a": "4.40",
    "o": "",
    "u": "",
-   "books": 17
+   "books": 19
   },
   {
    "id": "6f104e29ae14ebba34d3b1059afbb51b",
@@ -892,11 +606,24 @@
    "kickoff": "2026-12-12T17:30:00Z",
    "home": "Manchester City",
    "away": "Chelsea",
-   "h": "1.48",
+   "h": "1.53",
    "d": "4.60",
-   "a": "5.40",
+   "a": "5.00",
    "o": "",
    "u": "",
+   "books": 21
+  },
+  {
+   "id": "b16e0c6ab2e156fd65b3d09740a82282",
+   "league": "Championship",
+   "kickoff": "2026-12-13T14:00:00Z",
+   "home": "Lincoln City",
+   "away": "Norwich City",
+   "h": "3.50",
+   "d": "3.55",
+   "a": "1.86",
+   "o": "1.70",
+   "u": "2.08",
    "books": 16
   },
   {
@@ -908,9 +635,9 @@
    "h": "1.57",
    "d": "4.00",
    "a": "5.25",
-   "o": "1.69",
-   "u": "2.05",
-   "books": 16
+   "o": "1.75",
+   "u": "2.07",
+   "books": 21
   },
   {
    "id": "4ca33aecfb8b326b3972b8d72f3ee179",
@@ -918,12 +645,12 @@
    "kickoff": "2026-12-13T14:00:00Z",
    "home": "Brighton and Hove Albion",
    "away": "Everton",
-   "h": "1.62",
+   "h": "1.63",
    "d": "4.00",
-   "a": "4.85",
-   "o": "1.69",
-   "u": "2.06",
-   "books": 16
+   "a": "4.80",
+   "o": "1.68",
+   "u": "2.18",
+   "books": 21
   },
   {
    "id": "34d1c7380c6c304f12e434c3c87e430f",
@@ -931,12 +658,25 @@
    "kickoff": "2026-12-13T14:00:00Z",
    "home": "Sunderland",
    "away": "Nottingham Forest",
-   "h": "3.02",
-   "d": "3.20",
-   "a": "2.30",
-   "o": "2.04",
-   "u": "1.71",
-   "books": 16
+   "h": "3.10",
+   "d": "3.05",
+   "a": "2.40",
+   "o": "2.30",
+   "u": "1.62",
+   "books": 21
+  },
+  {
+   "id": "9604b30a7468b62e2c80075be598f377",
+   "league": "Scottish Premiership",
+   "kickoff": "2026-12-13T15:00:00Z",
+   "home": "Hearts",
+   "away": "Motherwell",
+   "h": "1.53",
+   "d": "4.20",
+   "a": "5.00",
+   "o": "1.51",
+   "u": "2.45",
+   "books": 19
   },
   {
    "id": "df7807df6be2c01cc46b590122c1cd7c",
@@ -944,12 +684,12 @@
    "kickoff": "2026-12-13T16:30:00Z",
    "home": "Coventry City",
    "away": "Aston Villa",
-   "h": "3.50",
+   "h": "3.60",
    "d": "3.75",
-   "a": "1.95",
-   "o": "1.58",
-   "u": "2.25",
-   "books": 16
+   "a": "1.91",
+   "o": "1.60",
+   "u": "2.32",
+   "books": 21
   },
   {
    "id": "547d4be26857a5298eebdcb3e90b2ffa",
@@ -957,12 +697,12 @@
    "kickoff": "2026-12-13T19:00:00Z",
    "home": "Crystal Palace",
    "away": "Manchester United",
-   "h": "3.00",
-   "d": "3.65",
-   "a": "2.10",
-   "o": "1.55",
-   "u": "2.31",
-   "books": 16
+   "h": "3.25",
+   "d": "3.70",
+   "a": "2.05",
+   "o": "1.56",
+   "u": "2.38",
+   "books": 21
   },
   {
    "id": "3687b7421ae896a7d4f204ac3a424207",
@@ -970,12 +710,64 @@
    "kickoff": "2026-12-14T20:00:00Z",
    "home": "Hull City",
    "away": "Tottenham Hotspur",
-   "h": "4.60",
-   "d": "3.80",
-   "a": "1.70",
-   "o": "1.67",
-   "u": "2.10",
-   "books": 16
+   "h": "4.50",
+   "d": "3.75",
+   "a": "1.75",
+   "o": "1.78",
+   "u": "1.98",
+   "books": 20
+  },
+  {
+   "id": "29491d82c4bf601a7416206316ceb66e",
+   "league": "Carabao Cup",
+   "kickoff": "2026-12-15T20:00:00Z",
+   "home": "Manchester City",
+   "away": "Bradford City",
+   "h": "1.10",
+   "d": "9.50",
+   "a": "17.00",
+   "o": "",
+   "u": "",
+   "books": 18
+  },
+  {
+   "id": "e45828357c52d8ee17b9c1d1ddb82106",
+   "league": "Carabao Cup",
+   "kickoff": "2026-12-16T19:30:00Z",
+   "home": "Crystal Palace",
+   "away": "Sunderland",
+   "h": "2.00",
+   "d": "3.40",
+   "a": "3.30",
+   "o": "1.85",
+   "u": "1.80",
+   "books": 17
+  },
+  {
+   "id": "74cf1b24b3733833e8559ceb41ad061f",
+   "league": "Carabao Cup",
+   "kickoff": "2026-12-16T20:00:00Z",
+   "home": "Liverpool",
+   "away": "Bournemouth",
+   "h": "1.70",
+   "d": "3.85",
+   "a": "4.20",
+   "o": "1.62",
+   "u": "2.12",
+   "books": 17
+  },
+  {
+   "id": "55386e8f44342460292aa8ab6ad76735",
+   "league": "Carabao Cup",
+   "kickoff": "2026-12-17T20:00:00Z",
+   "home": "Fleetwood Town",
+   "away": "Everton",
+   "h": "10.00",
+   "d": "5.50",
+   "a": "1.23",
+   "o": "1.54",
+   "u": "2.25",
+   "books": 17
   }
  ]
 }
