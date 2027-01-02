@@ -1,213 +1,18 @@
 {
- "updated": "2027-01-01T23:12:51.398Z",
- "creditsRemaining": 488,
+ "updated": "2027-01-02T15:09:48.025Z",
+ "creditsRemaining": 476,
  "fixtures": [
-  {
-   "id": "463e4b62d1ce56e5db8c960ad4543782",
-   "league": "Premier League",
-   "kickoff": "2027-01-02T12:30:00Z",
-   "home": "Brighton and Hove Albion",
-   "away": "Manchester United",
-   "h": "1.75",
-   "d": "4.00",
-   "a": "4.00",
-   "o": "",
-   "u": "",
-   "books": 21
-  },
-  {
-   "id": "9548d13ccf09dc87452b569d74684623",
-   "league": "Scottish Premiership",
-   "kickoff": "2027-01-02T12:30:00Z",
-   "home": "Dundee FC",
-   "away": "Dundee United",
-   "h": "2.90",
-   "d": "3.52",
-   "a": "2.25",
-   "o": "1.67",
-   "u": "2.20",
-   "books": 18
-  },
-  {
-   "id": "c08b9c7c02b0505d0dfdbd15dbec618f",
-   "league": "League One",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Stockport County FC",
-   "away": "Burton Albion",
-   "h": "1.25",
-   "d": "6.00",
-   "a": "9.50",
-   "o": "",
-   "u": "",
-   "books": 21
-  },
-  {
-   "id": "e7b673a70639cfaacde8e99eb0dd17eb",
-   "league": "League One",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Cambridge United",
-   "away": "Mansfield Town",
-   "h": "2.20",
-   "d": "3.40",
-   "a": "3.10",
-   "o": "1.79",
-   "u": "1.92",
-   "books": 21
-  },
-  {
-   "id": "0276df663d26b2c7adf88cba58ec14d6",
-   "league": "League One",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Plymouth Argyle",
-   "away": "Luton",
-   "h": "3.50",
-   "d": "3.75",
-   "a": "1.91",
-   "o": "1.55",
-   "u": "2.29",
-   "books": 21
-  },
-  {
-   "id": "b177e05c48833c136e845f4aa1fb115c",
-   "league": "League Two",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Northampton Town",
-   "away": "Bristol Rovers",
-   "h": "2.62",
-   "d": "3.10",
-   "a": "2.70",
-   "o": "2.08",
-   "u": "1.69",
-   "books": 21
-  },
-  {
-   "id": "39c1a250d86349b3724f0c6c111d5219",
-   "league": "League Two",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Gillingham",
-   "away": "Exeter City",
-   "h": "2.20",
-   "d": "3.30",
-   "a": "3.10",
-   "o": "2.00",
-   "u": "1.75",
-   "books": 21
-  },
-  {
-   "id": "b8a1f873d3951ef7d81eac51e422e5e3",
-   "league": "Premier League",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Arsenal",
-   "away": "Ipswich Town",
-   "h": "1.14",
-   "d": "8.00",
-   "a": "17.00",
-   "o": "",
-   "u": "",
-   "books": 21
-  },
-  {
-   "id": "65fb374c9824e5fc73c075002d5bf2d9",
-   "league": "Premier League",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Brentford",
-   "away": "Crystal Palace",
-   "h": "1.55",
-   "d": "4.33",
-   "a": "5.50",
-   "o": "1.61",
-   "u": "2.43",
-   "books": 21
-  },
-  {
-   "id": "0adfaae378e6b3c226a470a9b771409e",
-   "league": "Premier League",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Liverpool",
-   "away": "Coventry City",
-   "h": "1.22",
-   "d": "7.00",
-   "a": "11.00",
-   "o": "",
-   "u": "",
-   "books": 21
-  },
-  {
-   "id": "cada5c8a52a62c6c13d3afe23ca1b4c5",
-   "league": "Premier League",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Nottingham Forest",
-   "away": "Fulham",
-   "h": "1.85",
-   "d": "3.50",
-   "a": "4.30",
-   "o": "1.97",
-   "u": "1.80",
-   "books": 21
-  },
-  {
-   "id": "ffc65ae8ead9100f9beb4b2f1733b70f",
-   "league": "Premier League",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Sunderland",
-   "away": "Hull City",
-   "h": "2.00",
-   "d": "3.20",
-   "a": "4.00",
-   "o": "2.35",
-   "u": "1.56",
-   "books": 21
-  },
-  {
-   "id": "364d933f1c9e2466d2fc6648e839b5ac",
-   "league": "Scottish Premiership",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Falkirk F.C.",
-   "away": "Hibernian",
-   "h": "3.00",
-   "d": "3.50",
-   "a": "2.23",
-   "o": "1.76",
-   "u": "2.06",
-   "books": 18
-  },
-  {
-   "id": "04357cc76f851e944bfa1720de056416",
-   "league": "Scottish Premiership",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Hearts",
-   "away": "Kilmarnock",
-   "h": "1.33",
-   "d": "5.50",
-   "a": "7.00",
-   "o": "",
-   "u": "",
-   "books": 18
-  },
-  {
-   "id": "2b46d2f6fe50020298c21de9a828c4d5",
-   "league": "Scottish Premiership",
-   "kickoff": "2027-01-02T15:00:00Z",
-   "home": "Motherwell",
-   "away": "St Johnstone",
-   "h": "2.00",
-   "d": "3.50",
-   "a": "3.50",
-   "o": "1.76",
-   "u": "2.02",
-   "books": 18
-  },
   {
    "id": "abc1f8407d11fdad443f46c5e26ae3ed",
    "league": "Premier League",
    "kickoff": "2027-01-02T17:30:00Z",
    "home": "Bournemouth",
    "away": "Aston Villa",
-   "h": "2.20",
+   "h": "2.12",
    "d": "3.60",
-   "a": "3.00",
-   "o": "1.60",
-   "u": "2.32",
+   "a": "3.20",
+   "o": "1.61",
+   "u": "2.26",
    "books": 21
   },
   {
@@ -216,11 +21,11 @@
    "kickoff": "2027-01-03T12:00:00Z",
    "home": "Rangers",
    "away": "Celtic",
-   "h": "1.75",
-   "d": "3.92",
+   "h": "1.77",
+   "d": "3.90",
    "a": "4.00",
-   "o": "1.56",
-   "u": "2.44",
+   "o": "1.53",
+   "u": "2.43",
    "books": 18
   },
   {
@@ -231,7 +36,7 @@
    "away": "Newcastle United",
    "h": "1.75",
    "d": "4.00",
-   "a": "4.20",
+   "a": "4.00",
    "o": "1.54",
    "u": "2.40",
    "books": 21
@@ -243,10 +48,10 @@
    "home": "St Mirren",
    "away": "Aberdeen",
    "h": "2.40",
-   "d": "3.40",
-   "a": "2.75",
+   "d": "3.42",
+   "a": "2.77",
    "o": "1.73",
-   "u": "2.12",
+   "u": "2.15",
    "books": 18
   },
   {
@@ -257,9 +62,9 @@
    "away": "Tottenham Hotspur",
    "h": "1.67",
    "d": "4.00",
-   "a": "4.60",
-   "o": "",
-   "u": "",
+   "a": "4.50",
+   "o": "1.58",
+   "u": "2.31",
    "books": 21
   },
   {
@@ -268,11 +73,11 @@
    "kickoff": "2027-01-05T19:30:00Z",
    "home": "Arsenal",
    "away": "Brentford",
-   "h": "1.52",
+   "h": "1.53",
    "d": "4.33",
-   "a": "5.50",
+   "a": "5.45",
    "o": "1.57",
-   "u": "2.35",
+   "u": "2.38",
    "books": 20
   },
   {
@@ -297,7 +102,7 @@
    "h": "1.70",
    "d": "4.00",
    "a": "4.33",
-   "o": "1.63",
+   "o": "1.62",
    "u": "2.25",
    "books": 20
   },
@@ -310,9 +115,9 @@
    "h": "1.57",
    "d": "4.00",
    "a": "5.50",
-   "o": "1.81",
+   "o": "1.82",
    "u": "1.94",
-   "books": 20
+   "books": 21
   },
   {
    "id": "33c6284a1177c7cbc60698777868259e",
@@ -322,9 +127,9 @@
    "away": "Liverpool",
    "h": "4.75",
    "d": "4.00",
-   "a": "1.65",
-   "o": "1.71",
-   "u": "2.10",
+   "a": "1.66",
+   "o": "1.68",
+   "u": "2.12",
    "books": 20
   },
   {
@@ -335,7 +140,7 @@
    "away": "Chelsea",
    "h": "4.00",
    "d": "3.80",
-   "a": "1.79",
+   "a": "1.78",
    "o": "1.66",
    "u": "2.18",
    "books": 20
@@ -346,11 +151,11 @@
    "kickoff": "2027-01-06T19:30:00Z",
    "home": "Ipswich Town",
    "away": "Coventry City",
-   "h": "2.10",
-   "d": "3.50",
-   "a": "3.23",
-   "o": "1.75",
-   "u": "2.04",
+   "h": "2.19",
+   "d": "3.40",
+   "a": "3.10",
+   "o": "1.76",
+   "u": "2.01",
    "books": 20
   },
   {
@@ -359,11 +164,11 @@
    "kickoff": "2027-01-06T19:30:00Z",
    "home": "Fulham",
    "away": "Tottenham Hotspur",
-   "h": "3.30",
+   "h": "3.33",
    "d": "3.50",
    "a": "2.05",
    "o": "1.77",
-   "u": "2.00",
+   "u": "1.98",
    "books": 20
   },
   {
@@ -372,10 +177,10 @@
    "kickoff": "2027-01-06T20:15:00Z",
    "home": "Leeds United",
    "away": "Manchester City",
-   "h": "3.20",
-   "d": "3.60",
-   "a": "2.10",
-   "o": "1.73",
+   "h": "3.00",
+   "d": "3.58",
+   "a": "2.19",
+   "o": "1.72",
    "u": "2.08",
    "books": 20
   },
@@ -386,7 +191,7 @@
    "home": "Manchester United",
    "away": "Newcastle United",
    "h": "2.00",
-   "d": "3.77",
+   "d": "3.80",
    "a": "3.30",
    "o": "",
    "u": "",
@@ -400,7 +205,7 @@
    "away": "Everton",
    "h": "2.80",
    "d": "3.30",
-   "a": "2.28",
+   "a": "2.26",
    "o": "1.79",
    "u": "1.91",
    "books": 18
@@ -412,11 +217,11 @@
    "home": "Leicester City",
    "away": "Wigan Athletic",
    "h": "1.50",
-   "d": "4.30",
+   "d": "4.33",
    "a": "5.00",
    "o": "",
    "u": "",
-   "books": 19
+   "books": 18
   },
   {
    "id": "88c020ccd5093c0760b54eb0779b121a",
@@ -426,10 +231,10 @@
    "away": "Millwall",
    "h": "1.75",
    "d": "3.80",
-   "a": "3.90",
+   "a": "3.85",
    "o": "1.57",
    "u": "2.28",
-   "books": 19
+   "books": 18
   },
   {
    "id": "7f72bdc311e0ab1be1ae060eda1301fd",
@@ -442,7 +247,7 @@
    "a": "1.15",
    "o": "",
    "u": "",
-   "books": 19
+   "books": 18
   },
   {
    "id": "ded1e2d0dc7c3a1f9a200d8b0966ae87",
@@ -452,7 +257,7 @@
    "away": "Birmingham City",
    "h": "6.50",
    "d": "4.50",
-   "a": "1.40",
+   "a": "1.39",
    "o": "1.65",
    "u": "2.15",
    "books": 17
@@ -465,7 +270,7 @@
    "away": "Burnley",
    "h": "2.35",
    "d": "3.40",
-   "a": "2.70",
+   "a": "2.62",
    "o": "1.64",
    "u": "2.18",
    "books": 17
@@ -476,12 +281,12 @@
    "kickoff": "2027-01-09T12:15:00Z",
    "home": "Sunderland",
    "away": "Middlesbrough",
-   "h": "2.15",
-   "d": "3.35",
-   "a": "3.10",
+   "h": "2.19",
+   "d": "3.38",
+   "a": "3.05",
    "o": "1.86",
-   "u": "1.81",
-   "books": 17
+   "u": "1.83",
+   "books": 18
   },
   {
    "id": "3d5a575754f54b6cae0037acd46c5096",
@@ -490,8 +295,8 @@
    "home": "Newport County",
    "away": "Swansea City",
    "h": "5.50",
-   "d": "4.33",
-   "a": "1.45",
+   "d": "4.40",
+   "a": "1.44",
    "o": "1.66",
    "u": "2.14",
    "books": 17
@@ -502,12 +307,12 @@
    "kickoff": "2027-01-09T12:30:00Z",
    "home": "Stevenage",
    "away": "Cambridge United",
-   "h": "2.40",
+   "h": "2.39",
    "d": "3.00",
-   "a": "2.75",
-   "o": "2.20",
-   "u": "1.52",
-   "books": 11
+   "a": "2.77",
+   "o": "2.25",
+   "u": "1.55",
+   "books": 14
   },
   {
    "id": "04be8f13bfb62e4ae351d716b9964687",
@@ -515,11 +320,24 @@
    "kickoff": "2027-01-09T12:30:00Z",
    "home": "Oxford United",
    "away": "Wimbledon",
-   "h": "1.40",
-   "d": "4.40",
-   "a": "5.88",
-   "o": "1.57",
-   "u": "2.12",
+   "h": "1.36",
+   "d": "4.60",
+   "a": "6.40",
+   "o": "1.56",
+   "u": "2.25",
+   "books": 15
+  },
+  {
+   "id": "1cbe59956fe4554703e4ed0bf1787c6c",
+   "league": "League One",
+   "kickoff": "2027-01-09T15:00:00Z",
+   "home": "Huddersfield Town",
+   "away": "Barnsley",
+   "h": "1.35",
+   "d": "4.72",
+   "a": "6.50",
+   "o": "",
+   "u": "",
    "books": 10
   },
   {
@@ -528,12 +346,25 @@
    "kickoff": "2027-01-09T15:00:00Z",
    "home": "Doncaster Rovers",
    "away": "Wycombe Wanderers",
-   "h": "2.45",
+   "h": "2.50",
    "d": "3.40",
-   "a": "2.45",
+   "a": "2.40",
    "o": "1.65",
-   "u": "1.96",
-   "books": 11
+   "u": "2.08",
+   "books": 15
+  },
+  {
+   "id": "c0124af121a7fe0b77e91f5f6d7fcffe",
+   "league": "League One",
+   "kickoff": "2027-01-09T15:00:00Z",
+   "home": "Mansfield Town",
+   "away": "Plymouth Argyle",
+   "h": "2.17",
+   "d": "3.50",
+   "a": "2.80",
+   "o": "1.57",
+   "u": "2.25",
+   "books": 3
   },
   {
    "id": "2ec5413865bf2d34e87dc4635793276d",
@@ -541,12 +372,12 @@
    "kickoff": "2027-01-09T15:00:00Z",
    "home": "Bristol Rovers",
    "away": "Rochdale",
-   "h": "1.75",
-   "d": "3.63",
-   "a": "3.92",
-   "o": "1.71",
-   "u": "1.94",
-   "books": 8
+   "h": "1.76",
+   "d": "3.65",
+   "a": "3.85",
+   "o": "1.73",
+   "u": "1.95",
+   "books": 10
   },
   {
    "id": "6c962f171d3483ae889c4df03a62b37a",
@@ -557,9 +388,9 @@
    "h": "2.61",
    "d": "3.30",
    "a": "2.40",
-   "o": "1.77",
-   "u": "1.86",
-   "books": 8
+   "o": "1.79",
+   "u": "1.88",
+   "books": 10
   },
   {
    "id": "d744a2d8cc7fa494cf717b1d32291d10",
@@ -568,11 +399,11 @@
    "home": "Fleetwood Town",
    "away": "Colchester United",
    "h": "1.73",
-   "d": "3.52",
+   "d": "3.55",
    "a": "4.20",
-   "o": "1.84",
-   "u": "1.79",
-   "books": 8
+   "o": "1.86",
+   "u": "1.80",
+   "books": 10
   },
   {
    "id": "4a70ac5b5dccb47496d01d17e7484587",
@@ -581,11 +412,11 @@
    "home": "Tranmere Rovers",
    "away": "Swindon Town",
    "h": "1.70",
-   "d": "3.73",
-   "a": "4.33",
-   "o": "1.66",
-   "u": "2.01",
-   "books": 8
+   "d": "3.75",
+   "a": "4.31",
+   "o": "1.65",
+   "u": "2.02",
+   "books": 10
   },
   {
    "id": "9fe4bf11847c084811eccb1aeb519ea4",
@@ -595,7 +426,7 @@
    "away": "York City FC",
    "h": "1.95",
    "d": "3.60",
-   "a": "3.30",
+   "a": "3.25",
    "o": "1.65",
    "u": "2.17",
    "books": 11
@@ -607,7 +438,7 @@
    "home": "Blackpool",
    "away": "Queens Park Rangers",
    "h": "4.50",
-   "d": "4.00",
+   "d": "4.10",
    "a": "1.62",
    "o": "",
    "u": "",
@@ -619,7 +450,7 @@
    "kickoff": "2027-01-09T15:00:00Z",
    "home": "Ipswich Town",
    "away": "Bournemouth",
-   "h": "4.00",
+   "h": "4.10",
    "d": "3.90",
    "a": "1.73",
    "o": "1.50",
@@ -634,10 +465,10 @@
    "away": "Brighton and Hove Albion",
    "h": "4.00",
    "d": "3.70",
-   "a": "1.79",
-   "o": "1.75",
-   "u": "1.94",
-   "books": 14
+   "a": "1.78",
+   "o": "1.78",
+   "u": "1.96",
+   "books": 15
   },
   {
    "id": "2c28bdcb4e96741d8ff78649797e92b5",
@@ -645,12 +476,12 @@
    "kickoff": "2027-01-09T15:00:00Z",
    "home": "Milton Keynes Dons",
    "away": "Cardiff City",
-   "h": "2.61",
-   "d": "3.77",
+   "h": "2.60",
+   "d": "3.75",
    "a": "2.25",
    "o": "",
    "u": "",
-   "books": 14
+   "books": 15
   },
   {
    "id": "fc418ef1f0c00f6f653eefcec8d3bdaf",
@@ -660,10 +491,10 @@
    "away": "Rotherham United",
    "h": "1.37",
    "d": "4.75",
-   "a": "6.65",
+   "a": "6.50",
    "o": "1.62",
    "u": "2.20",
-   "books": 14
+   "books": 15
   },
   {
    "id": "4c2ff3e373082a6d2dd8b9436f30b4d8",
@@ -685,7 +516,7 @@
    "home": "Crewe Alexandra",
    "away": "Notts County FC",
    "h": "3.25",
-   "d": "3.70",
+   "d": "3.75",
    "a": "1.92",
    "o": "1.61",
    "u": "2.23",
@@ -702,7 +533,7 @@
    "a": "4.00",
    "o": "1.81",
    "u": "1.89",
-   "books": 14
+   "books": 15
   },
   {
    "id": "6e5f1d66e88cc2a3c306292533f49ac1",
@@ -710,12 +541,64 @@
    "kickoff": "2027-01-09T15:00:00Z",
    "home": "Luton Town",
    "away": "Portsmouth",
-   "h": "2.50",
-   "d": "3.40",
-   "a": "2.55",
+   "h": "2.45",
+   "d": "3.35",
+   "a": "2.60",
    "o": "1.80",
    "u": "1.89",
    "books": 11
+  },
+  {
+   "id": "ff5dc4951a6da1701748f2d99b0f6a77",
+   "league": "Scottish Premiership",
+   "kickoff": "2027-01-09T15:00:00Z",
+   "home": "Aberdeen",
+   "away": "Hearts",
+   "h": "3.70",
+   "d": "3.70",
+   "a": "1.88",
+   "o": "1.56",
+   "u": "2.32",
+   "books": 4
+  },
+  {
+   "id": "e9cbb88e0055d8b3a46bb4429fcffef9",
+   "league": "Scottish Premiership",
+   "kickoff": "2027-01-09T15:00:00Z",
+   "home": "Celtic",
+   "away": "Dundee FC",
+   "h": "1.13",
+   "d": "8.50",
+   "a": "16.00",
+   "o": "",
+   "u": "",
+   "books": 3
+  },
+  {
+   "id": "5af154300b34271ff6b8d117f722809e",
+   "league": "Scottish Premiership",
+   "kickoff": "2027-01-09T15:00:00Z",
+   "home": "Hibernian",
+   "away": "Motherwell",
+   "h": "1.91",
+   "d": "3.65",
+   "a": "3.63",
+   "o": "1.63",
+   "u": "2.20",
+   "books": 4
+  },
+  {
+   "id": "1f53d73f02848f0eb4ab0551443a285d",
+   "league": "Scottish Premiership",
+   "kickoff": "2027-01-09T15:00:00Z",
+   "home": "Kilmarnock",
+   "away": "St Mirren",
+   "h": "2.08",
+   "d": "3.60",
+   "a": "3.13",
+   "o": "1.57",
+   "u": "2.30",
+   "books": 4
   },
   {
    "id": "5f5cdbee7b6fe786ac9155549bab8f98",
@@ -723,9 +606,9 @@
    "kickoff": "2027-01-09T17:15:00Z",
    "home": "Nottingham Forest",
    "away": "Liverpool",
-   "h": "3.10",
+   "h": "3.05",
    "d": "3.50",
-   "a": "2.08",
+   "a": "2.05",
    "o": "1.70",
    "u": "2.08",
    "books": 16
@@ -738,9 +621,9 @@
    "away": "Watford",
    "h": "1.74",
    "d": "3.60",
-   "a": "4.10",
-   "o": "1.81",
-   "u": "1.89",
+   "a": "4.20",
+   "o": "1.82",
+   "u": "1.88",
    "books": 16
   },
   {
@@ -750,8 +633,8 @@
    "home": "Aston Villa",
    "away": "Bristol City",
    "h": "1.17",
-   "d": "6.55",
-   "a": "12.00",
+   "d": "6.63",
+   "a": "12.25",
    "o": "",
    "u": "",
    "books": 16
@@ -762,11 +645,11 @@
    "kickoff": "2027-01-09T17:45:00Z",
    "home": "Leeds United",
    "away": "Crystal Palace",
-   "h": "1.53",
-   "d": "4.00",
+   "h": "1.50",
+   "d": "4.10",
    "a": "5.50",
-   "o": "1.74",
-   "u": "2.02",
+   "o": "1.70",
+   "u": "2.10",
    "books": 16
   },
   {
@@ -777,7 +660,7 @@
    "away": "Manchester City",
    "h": "21.00",
    "d": "9.50",
-   "a": "1.10",
+   "a": "1.09",
    "o": "",
    "u": "",
    "books": 16
@@ -790,10 +673,10 @@
    "away": "Barrow AFC",
    "h": "1.17",
    "d": "7.00",
-   "a": "11.25",
+   "a": "11.00",
    "o": "",
    "u": "",
-   "books": 16
+   "books": 15
   },
   {
    "id": "e3a7d9c9586a90c7260e974cda495fb0",
@@ -802,11 +685,11 @@
    "home": "Mansfield Town",
    "away": "Tottenham Hotspur",
    "h": "9.50",
-   "d": "6.30",
+   "d": "6.20",
    "a": "1.21",
    "o": "",
    "u": "",
-   "books": 16
+   "books": 15
   },
   {
    "id": "d774c9f0a5474dbfa6f68bce16424532",
@@ -819,7 +702,7 @@
    "a": "5.50",
    "o": "1.62",
    "u": "2.23",
-   "books": 16
+   "books": 15
   },
   {
    "id": "e88e003d03fcef6372a563623ca26047",
@@ -828,11 +711,11 @@
    "home": "Norwich City",
    "away": "Derby County",
    "h": "1.62",
-   "d": "3.98",
+   "d": "4.00",
    "a": "4.50",
    "o": "1.61",
    "u": "2.23",
-   "books": 16
+   "books": 15
   },
   {
    "id": "9dd19fdf807ebdbc7f70da4c9482ce6e",
@@ -841,11 +724,11 @@
    "home": "Grimsby Town",
    "away": "Reading",
    "h": "3.10",
-   "d": "3.55",
+   "d": "3.50",
    "a": "2.05",
    "o": "1.57",
    "u": "2.30",
-   "books": 16
+   "books": 15
   },
   {
    "id": "83e57be98edd3a2f77bb6011e50ebf87",
@@ -853,12 +736,12 @@
    "kickoff": "2027-01-10T14:30:00Z",
    "home": "Preston North End",
    "away": "West Ham United",
-   "h": "4.90",
+   "h": "4.80",
    "d": "3.90",
-   "a": "1.60",
+   "a": "1.58",
    "o": "1.68",
    "u": "2.10",
-   "books": 16
+   "books": 15
   },
   {
    "id": "788d7f530d971bd3f8feba285a311301",
@@ -866,12 +749,12 @@
    "kickoff": "2027-01-10T14:30:00Z",
    "home": "West Bromwich Albion",
    "away": "Stoke City",
-   "h": "2.02",
-   "d": "3.27",
+   "h": "2.00",
+   "d": "3.30",
    "a": "3.40",
    "o": "1.89",
    "u": "1.78",
-   "books": 16
+   "books": 15
   },
   {
    "id": "1aeaeaa6f97319a83b5d70d9b4c0eb95",
@@ -879,12 +762,12 @@
    "kickoff": "2027-01-10T16:30:00Z",
    "home": "Chelsea",
    "away": "Manchester United",
-   "h": "1.81",
-   "d": "3.80",
+   "h": "1.80",
+   "d": "3.85",
    "a": "3.60",
    "o": "",
    "u": "",
-   "books": 15
+   "books": 14
   },
   {
    "id": "a90aebc95f835bbba9661b40cd9c0140",
@@ -893,11 +776,11 @@
    "home": "Blackburn Rovers",
    "away": "Newcastle United",
    "h": "7.00",
-   "d": "4.80",
+   "d": "4.90",
    "a": "1.33",
    "o": "",
    "u": "",
-   "books": 15
+   "books": 14
   }
  ]
 }
